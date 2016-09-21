@@ -1,8 +1,3 @@
-# Welcome to the Projeto-GDE wiki!
-
-
-### Gestão de Requisitos
-
 1. Apresentação da necessidade do projeto: descrever os motivos, necessidades e benefícios do projeto. O grupo pode usar o Value proposition para a demonstração. 
 
 2. Especificação dos Requisitos: utilizando histórias de usuários. 
