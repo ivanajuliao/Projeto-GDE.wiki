@@ -1,4 +1,3 @@
-###Projeto detalhado: 
 
 1. Diagramas para exemplificar a solução: pode ser utilizado a linguagem UML. 
 
